@@ -6,7 +6,7 @@
 
 ## 📦 Installation
 
-1. Télécharge le fichier `.jar` depuis [Modrinth](https://modrinth.com/plugin/admindupe) ou .  
+1. Télécharge le fichier `.jar` depuis [Modrinth](https://modrinth.com/plugin/admindupe) ou Dans Les Releases.  
 2. Place-le dans le dossier `plugins` de ton serveur PaperMC.  
 3. Lance le serveur pour générer `config.yml` et le dossier `lang/`.  
 4. Arrête le serveur et configure les fichiers si nécessaire.  
